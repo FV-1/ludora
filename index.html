@@ -319,83 +319,10 @@ section.block { padding-block: 104px; }
 .screen .kick { font: 500 .75em/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--s-accent-text); }
 .screen .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
-/* Fiche de jeu */
-.sc-fiche .bg { height: 64%; }
-.sc-fiche::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(11,13,18,.1) 0%, rgba(11,13,18,.55) 38%, var(--s-bg) 64%); }
-.fiche { position: relative; z-index: 2; height: 100%; padding: 10.5em 3.2em 2.4em; display: grid; grid-template-rows: auto auto auto 1fr; gap: 1.6em; }
-.fiche-top { display: flex; align-items: flex-end; gap: 1.8em; }
-.fiche-top .fc { width: 9.5em; aspect-ratio: 2 / 3; object-fit: cover; border-radius: .6em; box-shadow: 0 1.4em 2.4em -1em rgba(0,0,0,.8); }
-.fi { display: grid; gap: .6em; padding-bottom: .3em; }
-.fi h4 { font-size: 2.8em; line-height: 1; font-weight: 700; }
-.fi .meta { font-size: .95em; color: var(--s-muted); }
-.acts { display: flex; gap: .7em; margin-top: .4em; }
-.acts span { display: inline-grid; place-items: center; height: 2.6em; border-radius: 999px; font-weight: 700; font-size: .95em; }
-.acts .play { padding: 0 1.8em; background: var(--s-accent); color: #fff; }
-.acts .ghost { width: 2.6em; border: 1px solid var(--s-line); color: var(--s-soft); background: rgba(18,21,29,.7); }
-.fiche-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--s-line); padding-block: 1em; }
-.fiche-stats b { display: block; margin-top: .3em; font: 600 1.25em/1.2 var(--display); color: var(--s-text); }
-.fiche-stats .ok { color: var(--s-ok); }
-.fiche-stats .stars { color: var(--s-amber); letter-spacing: .05em; }
-.fiche-stats .stars span { color: var(--s-line); }
-.fiche-tabs { display: flex; gap: 2em; font-size: .92em; font-weight: 600; color: var(--s-muted); }
-.fiche-tabs .on { color: var(--s-text); box-shadow: 0 .55em 0 -.4em var(--s-accent); }
-.fiche-body { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2em; align-items: start; }
-.fiche-body p { margin: 0; font-size: .95em; line-height: 1.65; color: var(--s-soft); }
-.fiche-card { padding: 1em 1.2em; border-radius: .8em; background: var(--s-panel); border: 1px solid var(--s-line); display: grid; gap: .7em; }
-.fiche-card > span { font-size: .8em; color: var(--s-muted); }
-.spark { display: flex; align-items: flex-end; gap: .35em; height: 3.2em; }
-.spark i { flex: 1; height: calc(var(--h) * 100%); border-radius: .2em .2em 0 0; background: var(--s-accent); opacity: .85; transform-origin: bottom; }
-
-/* Mode manette */
-.sc-pad .bg { filter: brightness(.42) saturate(1.1); }
-.sc-pad::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(11,13,18,.55) 0%, transparent 30%, rgba(11,13,18,.35) 55%, rgba(11,13,18,.92) 100%); }
-.pad { position: relative; z-index: 2; height: 100%; padding: 1.8em 3em 1.6em; display: grid; grid-template-rows: auto 1fr auto auto; }
-.pad-top { display: flex; align-items: center; gap: 2.2em; font: 600 1.05em/1 var(--display); color: rgba(241,243,248,.6); }
-.pad-top .on { color: var(--s-text); box-shadow: 0 .6em 0 -.45em var(--s-text); }
-.pad-top em { margin-left: auto; font: 500 .9em/1 var(--mono); font-style: normal; color: var(--s-soft); }
-.pad-hero { align-self: center; display: grid; gap: .7em; }
-.pad-hero h4 { font-size: 3.6em; line-height: 1; font-weight: 700; }
-.pad-hero p { margin: 0; font-size: 1em; color: var(--s-soft); }
-.pad-row { display: grid; gap: .9em; margin-bottom: 1.6em; }
-.pad-covers { display: flex; align-items: flex-end; gap: 1.1em; }
-.pad-covers img { width: 7.6em; aspect-ratio: 2 / 3; object-fit: cover; border-radius: .5em; opacity: .75; }
-.pad-covers .focus { width: 10.4em; opacity: 1; box-shadow: 0 0 0 .22em var(--s-bg), 0 0 0 .42em var(--s-text), 0 1.2em 2.6em -.6em rgba(107,78,255,.8); }
-.pad-legend { display: flex; justify-content: flex-end; gap: 2em; font-size: .85em; font-weight: 600; color: var(--s-soft); }
-.pad-legend span { display: inline-flex; align-items: center; gap: .55em; }
-.pad-legend kbd { display: inline-grid; place-items: center; min-width: 1.9em; height: 1.9em; padding: 0 .45em; border-radius: 999px; font: 700 .8em/1 var(--body); background: #2a2f3d; color: #fff; }
-.pad-legend kbd.a { background: #3fae49; }
-.pad-legend kbd.b { background: #d9443f; }
-.pad-legend kbd.y { background: #e6b422; color: #1a1400; }
-
-/* Statistiques */
-.stats { height: 100%; padding: 2.4em 3em; display: grid; grid-template-rows: auto auto 1fr; gap: 1.6em; }
-.st-head { display: flex; align-items: center; justify-content: space-between; }
-.st-head h4 { font-size: 2em; font-weight: 700; }
-.st-chips { display: flex; gap: .5em; }
-.st-chips span { padding: .5em 1em; border-radius: 999px; border: 1px solid var(--s-line); font-size: .8em; font-weight: 600; color: var(--s-muted); }
-.st-chips .on { background: var(--s-text); border-color: var(--s-text); color: var(--s-bg); }
-.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1em; }
-.kpis > div, .st-card { padding: 1.1em 1.3em; border-radius: .8em; background: var(--s-panel); border: 1px solid var(--s-line); }
-.kpis b { display: block; margin-top: .35em; font: 700 1.9em/1 var(--display); color: var(--s-text); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.st-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 1em; min-height: 0; }
-.st-card { display: grid; grid-template-rows: auto 1fr auto; gap: 1em; min-height: 0; }
-.chart { position: relative; display: grid; grid-template-columns: 2.6em minmax(0, 1fr); min-height: 0; }
-.chart .grid { display: flex; flex-direction: column; justify-content: space-between; font: 400 .7em/1 var(--mono); color: var(--s-muted); padding-block: 0; }
-.chart .bars {
-  display: flex; align-items: flex-end; gap: .55em; height: 100%;
-  background: repeating-linear-gradient(180deg, var(--s-line) 0 1px, transparent 1px calc(100% / 3));
-  border-bottom: 1px solid var(--s-line);
-}
-.chart .bars i { flex: 1; height: calc(var(--v) / 6 * 100%); min-height: 1px; border-radius: .25em .25em 0 0; background: #3b3470; transform-origin: bottom; }
-.chart .bars i.today { background: var(--s-accent); }
-.days { display: grid; grid-template-columns: 2.6em repeat(14, minmax(0, 1fr)); column-gap: .55em; font: 400 .7em/1 var(--mono); color: var(--s-muted); text-align: center; }
-.days span:first-child { grid-column: 2; }
-.top-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9em; align-content: start; }
-.top-list li { display: grid; grid-template-columns: 2.4em minmax(0, 1fr) auto; align-items: center; gap: .9em; }
-.top-list img { width: 2.4em; aspect-ratio: 2 / 3; object-fit: cover; border-radius: .3em; }
-.top-list span { display: grid; gap: .45em; font-size: .9em; font-weight: 600; color: var(--s-text); }
-.top-list span i { display: block; height: .35em; border-radius: 1em; background: linear-gradient(90deg, var(--s-accent) calc(var(--p) * 100%), var(--s-line) 0); }
-.top-list b { font: 500 .85em/1 var(--mono); color: var(--s-soft); }
+/* Captures réelles de l'application */
+.screens .screen { aspect-ratio: 5 / 3; }
+.screen .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.tabs button { white-space: nowrap; }
 .gallery-note { margin-top: 12px; font-size: 0.8rem; color: var(--muted); }
 
 /* Fonctionnalités */
@@ -494,6 +421,18 @@ section.block { padding-block: 104px; }
 .revive h3 { font-size: 1.05rem; font-weight: 600; }
 .revive p { color: var(--muted); font-size: 0.95rem; }
 @media (max-width: 760px) { .revive { grid-template-columns: minmax(0, 1fr); } }
+
+/* Découvrir et Nintendo Switch */
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.duo > div { padding: 30px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); display: grid; gap: 12px; align-content: start; min-width: 0; transition: border-color .3s ease; }
+.duo > div:hover { border-color: var(--accent-line); }
+.duo .duo-tag { display: inline-flex; align-items: center; gap: 10px; font: 500 0.72rem/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent-text); }
+.duo .duo-tag svg { width: 22px; height: 22px; }
+.duo h3 { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; }
+.duo p { color: var(--muted); font-size: 0.98rem; }
+.duo .checks { margin-top: 8px; }
+.duo-note { margin-top: 20px; color: var(--muted); font-size: 0.88rem; }
+@media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } .duo > div { padding: 24px; } }
 .legal { margin-top: 28px; font-size: 0.85rem; color: var(--muted); max-width: 62em; padding-left: 14px; border-left: 2px solid var(--amber-line); }
 
 /* ---------- Manette ---------- */
@@ -516,7 +455,7 @@ section.block { padding-block: 104px; }
 @media (max-width: 520px) { .modes-head { display: none; } .modes dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
 
 /* ---------- Essayer ---------- */
-.dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .dl .soon { display: grid; gap: 6px; padding: 24px; border-radius: var(--radius); border: 1px dashed var(--line); }
 .dl .soon .os, .dl .soon .os svg { color: var(--muted); }
 .dl .os svg { fill: currentColor; }
@@ -558,10 +497,6 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
   .tabs button[aria-selected="true"] i { animation: fill 7s linear both; }
   .gallery.paused .tabs i { animation-play-state: paused; }
   .screen.is-on .bg { animation: kenburns 9s ease-out both; }
-  .sc-stats.is-on .bars i, .sc-fiche.is-on .spark i { animation: bar .9s var(--ease) both; }
-  .sc-stats.is-on .bars i:nth-child(n+5) { animation-delay: .08s; } .sc-stats.is-on .bars i:nth-child(n+9) { animation-delay: .16s; } .sc-stats.is-on .bars i:nth-child(n+12) { animation-delay: .24s; }
-  .sc-stats.is-on .top-list span i { animation: grow-x 1s var(--ease) .2s both; }
-  .sc-pad.is-on .focus { animation: focus-in .7s var(--ease) both; }
   @keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   @keyframes kenburns { from { scale: 1.08; } to { scale: 1; } }
   @keyframes bar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
@@ -649,7 +584,10 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
   <symbol id="i-arch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></symbol>
   <symbol id="i-stats" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
   <symbol id="i-pad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a5 5 0 0 1 4.8 6.4l-1 3.4a2.4 2.4 0 0 1-4.1.9L15 16H9l-1.7 2.7a2.4 2.4 0 0 1-4.1-.9l-1-3.4A5 5 0 0 1 7 8Z"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.8" cy="13.3" r=".6" fill="currentColor"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="16" rx="2"/><path d="M8 2h11a2 2 0 0 1 2 2v14"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="i-check"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7L3 18.5zM11 12.5h10V21l-10-1.4z"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8a4.6 4.6 0 0 0-3.6-2c-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.3-.8a4.9 4.9 0 0 0-4.1 2.5c-1.8 3.1-.5 7.600 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.7-1-2.7-4.1ZM14 5.1c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.900-1 3 1.1.1 2.200-.6 2.9-1.4Z"/></symbol>
 </svg>
@@ -660,6 +598,7 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
     <nav class="nav" aria-label="Sections">
       <a href="#apercu">Aperçu</a>
       <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#decouvrir">Découvrir</a>
       <a href="#conservatoire">Conservatoire</a>
       <a href="#manette">Manette</a>
       <a href="#essayer">Essayer</a>
@@ -676,7 +615,7 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="intro">
-        <p class="eyebrow">Launcher de jeux · Windows &amp; macOS</p>
+        <p class="eyebrow">Launcher de jeux · Windows</p>
         <h1><span class="w">Tous</span> <span class="w">vos</span> <span class="w">jeux,</span> <em class="w">une seule</em> <span class="w">bibliothèque.</span></h1>
         <p class="lead">Ludora rassemble les jeux de <strong>huit plateformes</strong>, ceux installés hors de toute boutique et, avec le Conservatoire, ceux de vos anciennes consoles. À la souris comme à la manette.</p>
         <div class="ctas">
@@ -693,9 +632,10 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
               <div class="app-side">
                 <span><svg><use href="#i-home"/></svg>Accueil</span>
                 <span class="on"><svg><use href="#i-lib"/></svg>Bibliothèque</span>
-                <span><svg><use href="#i-arch"/></svg>Conservatoire</span>
+                <span><svg><use href="#i-compass"/></svg>Découvrir</span>
                 <span><svg><use href="#i-stats"/></svg>Statistiques</span>
-                <span><svg><use href="#i-pad"/></svg>Options</span>
+                <span><svg><use href="#i-cards"/></svg>Cartes</span>
+                <span><svg><use href="#i-sliders"/></svg>Paramètres</span>
               </div>
               <div class="app-main">
                 <div class="app-head"><b>Bibliothèque</b><small>148 jeux · 1 206 h jouées</small></div>
@@ -750,109 +690,30 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
       <div class="sec-head reveal">
         <p class="eyebrow">En images</p>
         <h2>Un launcher qu'on a envie d'ouvrir.</h2>
-        <p>La fiche d'un jeu, le mode manette et les statistiques, tels qu'ils apparaissent dans Ludora.</p>
+        <p>L'accueil, la bibliothèque, la fiche d'un jeu, Découvrir, le mode manette et les statistiques, tels qu'ils s'affichent dans l'application.</p>
       </div>
       <div class="tabs" role="tablist" aria-label="Écrans de Ludora">
-        <button type="button" role="tab" id="t-fiche" aria-controls="s-fiche" aria-selected="true">Fiche de jeu<i></i></button>
-        <button type="button" role="tab" id="t-pad" aria-controls="s-pad" aria-selected="false" tabindex="-1">Mode manette<i></i></button>
-        <button type="button" role="tab" id="t-stats" aria-controls="s-stats" aria-selected="false" tabindex="-1">Statistiques<i></i></button>
+        <button type="button" role="tab" id="t-accueil" aria-controls="s-accueil" aria-selected="true">Accueil<i></i></button>
+        <button type="button" role="tab" id="t-bibliotheque" aria-controls="s-bibliotheque" aria-selected="false" tabindex="-1">Bibliothèque<i></i></button>
+        <button type="button" role="tab" id="t-fiche" aria-controls="s-fiche" aria-selected="false" tabindex="-1">Fiche de jeu<i></i></button>
+        <button type="button" role="tab" id="t-decouvrir-pc" aria-controls="s-decouvrir-pc" aria-selected="false" tabindex="-1">Découvrir · PC<i></i></button>
+        <button type="button" role="tab" id="t-decouvrir-switch" aria-controls="s-decouvrir-switch" aria-selected="false" tabindex="-1">Découvrir · Switch<i></i></button>
+        <button type="button" role="tab" id="t-mode-manette" aria-controls="s-mode-manette" aria-selected="false" tabindex="-1">Mode manette<i></i></button>
+        <button type="button" role="tab" id="t-statistiques" aria-controls="s-statistiques" aria-selected="false" tabindex="-1">Statistiques<i></i></button>
       </div>
       <div class="viewer reveal">
         <div class="viewer-bar"><img src="img/logo.svg" alt="">Ludora<span>— ▢ ✕</span></div>
         <div class="screens">
-
-          <div class="screen sc-fiche is-on" id="s-fiche" role="tabpanel" aria-labelledby="t-fiche">
-            <img class="bg" src="img/stardew-valley-capture-1.jpg" alt="">
-            <div class="fiche">
-              <div class="fiche-top">
-                <img class="fc" src="img/stardew-valley.jpg" alt="Jaquette de Stardew Valley">
-                <div class="fi">
-                  <span class="kick">PC · Steam</span>
-                  <h4>Stardew Valley</h4>
-                  <p class="meta">2016 · ConcernedApe · Indépendant, RPG, Simulation</p>
-                  <div class="acts"><span class="play">▶&nbsp; Jouer</span><span class="ghost">♥</span><span class="ghost">⋯</span></div>
-                </div>
-              </div>
-              <div class="fiche-stats">
-                <div><small>Temps de jeu</small><b>38 h 12</b></div>
-                <div><small>Dernière session</small><b>Hier</b></div>
-                <div><small>Statut</small><b class="ok">En cours</b></div>
-                <div><small>Note</small><b class="stars">★★★★<span>★</span></b></div>
-              </div>
-              <div class="fiche-tabs"><span class="on">Présentation</span><span>Médias</span><span>Config requise</span><span>Réglages</span></div>
-              <div class="fiche-body">
-                <p>Vous héritez de la vieille ferme de votre grand-père à Stardew Valley. Avec quelques outils de seconde main et une poignée de pièces, vous partez commencer une nouvelle vie : cultiver, élever, pêcher, explorer les mines et vous faire une place parmi les habitants.</p>
-                <div class="fiche-card">
-                  <small>Vos sessions</small>
-                  <div class="spark"><i style="--h:.35"></i><i style="--h:.6"></i><i style="--h:.2"></i><i style="--h:.8"></i><i style="--h:.5"></i><i style="--h:.95"></i><i style="--h:.4"></i><i style="--h:.7"></i></div>
-                  <span>Record : 4 h 05 d'affilée</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="screen sc-pad" id="s-pad" role="tabpanel" aria-labelledby="t-pad" aria-hidden="true">
-            <img class="bg" src="img/portal-2-capture-0.jpg" alt="">
-            <div class="pad">
-              <div class="pad-top"><span class="on">Accueil</span><span>Bibliothèque</span><span>Découvrir</span><em>21:42</em></div>
-              <div class="pad-hero">
-                <span class="kick">Reprendre la partie</span>
-                <h4>Portal 2</h4>
-                <p>12 h 40 jouées · Dernière session il y a 2 jours</p>
-              </div>
-              <div class="pad-row">
-                <small>Joués récemment</small>
-                <div class="pad-covers">
-                  <img class="focus" src="img/portal-2.jpg" alt="Portal 2">
-                  <img src="img/stardew-valley.jpg" alt="">
-                  <img src="img/terraria.jpg" alt="">
-                  <img src="img/the-binding-of-isaac-rebirth.jpg" alt="">
-                  <img src="img/half-life-2.jpg" alt="">
-                  <img src="img/left-4-dead-2.jpg" alt="">
-                  <img src="img/team-fortress-2.jpg" alt="">
-                </div>
-              </div>
-              <div class="pad-legend"><span><kbd class="a">A</kbd>Jouer</span><span><kbd class="y">Y</kbd>Actions</span><span><kbd>LB</kbd><kbd>RB</kbd>Onglets</span><span><kbd class="b">B</kbd>Retour</span></div>
-            </div>
-          </div>
-
-          <div class="screen sc-stats" id="s-stats" role="tabpanel" aria-labelledby="t-stats" aria-hidden="true">
-            <div class="stats">
-              <div class="st-head"><h4>Statistiques</h4><span class="st-chips"><span class="on">14 jours</span><span>Mois</span><span>Année</span><span>Tout</span></span></div>
-              <div class="kpis">
-                <div><small>Temps de jeu</small><b>1 206 h</b></div>
-                <div><small>Sessions</small><b>842</b></div>
-                <div><small>Moyenne</small><b>1 h 26</b></div>
-                <div><small>Record</small><b>6 h 40</b></div>
-              </div>
-              <div class="st-grid">
-                <div class="st-card">
-                  <small>Activité des 14 derniers jours</small>
-                  <div class="chart">
-                    <div class="grid"><span>6 h</span><span>4 h</span><span>2 h</span><span>0</span></div>
-                    <div class="bars">
-                      <i style="--v:1.2"></i><i style="--v:0"></i><i style="--v:2.5"></i><i style="--v:3.1"></i><i style="--v:0.8"></i><i style="--v:4.2"></i><i style="--v:5.6"></i>
-                      <i style="--v:2"></i><i style="--v:1.1"></i><i style="--v:0"></i><i style="--v:3.4"></i><i style="--v:2.7"></i><i style="--v:6.1"></i><i class="today" style="--v:1.9"></i>
-                    </div>
-                  </div>
-                  <div class="days"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
-                </div>
-                <div class="st-card">
-                  <small>Les plus joués</small>
-                  <ol class="top-list">
-                    <li><img src="img/terraria.jpg" alt=""><span>Terraria<i style="--p:1"></i></span><b>214 h</b></li>
-                    <li><img src="img/stardew-valley.jpg" alt=""><span>Stardew Valley<i style="--p:.87"></i></span><b>186 h</b></li>
-                    <li><img src="img/the-binding-of-isaac-rebirth.jpg" alt=""><span>Isaac: Rebirth<i style="--p:.6"></i></span><b>128 h</b></li>
-                    <li><img src="img/portal-2.jpg" alt=""><span>Portal 2<i style="--p:.19"></i></span><b>41 h</b></li>
-                  </ol>
-                </div>
-              </div>
-            </div>
-          </div>
-
+          <div class="screen is-on" id="s-accueil" role="tabpanel" aria-labelledby="t-accueil"><img class="shot" src="img/capture-accueil.jpg" alt="Accueil : reprise de Baldur's Gate 3, jeux joués récemment et suggestion du jour" width="2000" height="1200" decoding="async"></div>
+          <div class="screen" id="s-bibliotheque" role="tabpanel" aria-labelledby="t-bibliotheque" aria-hidden="true"><img class="shot" src="img/capture-bibliotheque.jpg" alt="Bibliothèque en grille avec filtres, tri et index alphabétique" width="2000" height="1200" decoding="async" loading="lazy"></div>
+          <div class="screen" id="s-fiche" role="tabpanel" aria-labelledby="t-fiche" aria-hidden="true"><img class="shot" src="img/capture-fiche.jpg" alt="Fiche d'ELDEN RING : logo, statut 100 %, note, plateforme, poids et présentation" width="2000" height="1200" decoding="async" loading="lazy"></div>
+          <div class="screen" id="s-decouvrir-pc" role="tabpanel" aria-labelledby="t-decouvrir-pc" aria-hidden="true"><img class="shot" src="img/capture-decouvrir-pc.jpg" alt="Onglet PC de Découvrir : 858 titres, grandes licences, AAA et suggestions" width="2000" height="1200" decoding="async" loading="lazy"></div>
+          <div class="screen" id="s-decouvrir-switch" role="tabpanel" aria-labelledby="t-decouvrir-switch" aria-hidden="true"><img class="shot" src="img/capture-decouvrir-switch.jpg" alt="Onglet Nintendo Switch de Découvrir : grandes licences, exclusivités, Mario, Zelda, Pokémon" width="2000" height="1200" decoding="async" loading="lazy"></div>
+          <div class="screen" id="s-mode-manette" role="tabpanel" aria-labelledby="t-mode-manette" aria-hidden="true"><img class="shot" src="img/capture-mode-manette.jpg" alt="Mode manette plein écran, façon PS5" width="2000" height="1200" decoding="async" loading="lazy"></div>
+          <div class="screen" id="s-statistiques" role="tabpanel" aria-labelledby="t-statistiques" aria-hidden="true"><img class="shot" src="img/capture-statistiques.jpg" alt="Statistiques : calendrier jour par jour, heures de jeu, jours de la semaine et plateformes" width="2000" height="1200" decoding="async" loading="lazy"></div>
         </div>
       </div>
-      <p class="gallery-note">Écrans reconstitués à partir de l'interface de Ludora. Chiffres d'exemple.</p>
+      <p class="gallery-note">Captures de la version 0.9.37, avec une bibliothèque d'exemple. L'interface porte encore son nom de projet, AppJeux.</p>
     </div>
   </section>
 
@@ -872,7 +733,7 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
         <div class="feature reveal">
           <svg><use href="#i-stats"/></svg>
           <h3>Un temps de jeu juste</h3>
-          <p>La mise en veille n'est jamais comptée et l'inactivité peut être exclue. Total, record et activité des 14 derniers jours.</p>
+          <p>La mise en veille n'est jamais comptée et l'inactivité peut être exclue. Calendrier jour par jour, temps par mois et bilan « Ton année ».</p>
         </div>
         <div class="feature reveal reveal-late">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M14 8h4v3h-4zM8 21h8"/></svg>
@@ -884,7 +745,60 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
           <h3>Un lancement soigné</h3>
           <p>Bannière et logo du jeu en plein écran, jusqu'à ce que la fenêtre du jeu soit vraiment prête.</p>
         </div>
+        <div class="feature reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="16" rx="2"/><path d="M8 2h11a2 2 0 0 1 2 2v14"/><path d="M9 11l1.2 2.4 2.6.4-1.9 1.8.5 2.6L9 17l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4z"/></svg>
+          <h3>Cartes à collectionner</h3>
+          <p>Des boosters gagnés en jouant, des séries tirées des wikis de vos jeux, avec leurs raretés et votre progression.</p>
+        </div>
+        <div class="feature reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V11h4v10M10 21V4h5v17M16 21v-7h3v7"/></svg>
+          <h3>La ville du disque dur</h3>
+          <p>Dans les statistiques, chaque jeu installé devient un immeuble en 3D, haut comme sa taille et éclairé si vous y jouez.</p>
+        </div>
+        <div class="feature reveal reveal-late">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l-2 7H9z"/><path d="M9 10v9a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-9"/><path d="M12 14v2"/></svg>
+          <h3>Mode lampe torche</h3>
+          <p>La fiche d'un jeu d'horreur s'ouvre dans le noir : la souris éclaire la page, et sa batterie ne dure pas éternellement.</p>
+        </div>
+        <div class="feature reveal reveal-late">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Sauvegarde des parties</h3>
+          <p>Les sauvegardes de vos jeux sont copiées après chaque partie, avec plusieurs versions gardées et une restauration en un clic.</p>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <section class="block" id="decouvrir" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Découvrir</p>
+        <h2>Votre prochain jeu, sur PC comme sur Switch.</h2>
+        <p>Un catalogue de plus de 1 100 titres pour trouver à quoi jouer ensuite, et vos jeux Switch lancés depuis la même bibliothèque que vos jeux PC.</p>
+      </div>
+      <div class="duo">
+        <div class="reveal">
+          <span class="duo-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Catalogue · PC et Switch</span>
+          <h3>Le catalogue Découvrir</h3>
+          <p>Chaque titre a sa fiche complète, avec jaquette, captures et bande-annonce. Les onglets PC et Switch gardent chacun leurs filtres, leur recherche et leur tri.</p>
+          <ul class="checks">
+            <li><svg><use href="#i-check"/></svg><span>Grandes licences, AAA et exclusivités Switch en un clic</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Fiches complétées par Steam, IGDB et SteamGridDB</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Une liste de souhaits pour les jeux PC qui vous tentent</span></li>
+          </ul>
+        </div>
+        <div class="reveal reveal-late">
+          <span class="duo-tag"><svg fill="currentColor"><use href="#l-nintendoswitch"/></svg>Émulation · Eden</span>
+          <h3>La Nintendo Switch avec Eden</h3>
+          <p>Indiquez vos dossiers de jeux Switch : Ludora lit chaque fichier NSP ou XCI, reconnaît le jeu et sa version, puis le lance dans Eden en plein écran.</p>
+          <ul class="checks">
+            <li><svg><use href="#i-check"/></svg><span>Une rangée Nintendo Switch sur l'Accueil et un filtre dans la Bibliothèque</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Temps de jeu et sessions suivis comme pour un jeu PC</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Sauvegardes Eden de chaque profil copiées après chaque partie</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="duo-note reveal">Eden s'installe séparément. Ludora ne fournit ni jeux ni clés : il lance uniquement les copies que vous possédez.</p>
     </div>
   </section>
 
@@ -970,32 +884,27 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="eyebrow">Essayer</p>
-        <h2>Essayez Ludora sur votre ordinateur</h2>
-        <p>L'édition d'essai embarque 12 jeux préchargés et fonctionne sans compte ni configuration. Les lancements y sont simulés.</p>
+        <h2>Installez Ludora sur votre PC</h2>
+        <p>La dernière version publiée, sans compte à créer. Ludora se met ensuite à jour tout seul.</p>
       </div>
       <div class="dl">
-        <a class="reveal" href="https://github.com/FV-1/AppJeux-Demo/releases/latest/download/AppJeux-Demo-0.9.10-Windows.exe">
+        <a class="reveal" id="dl-win" href="https://github.com/FV-1/AppJeux/releases/latest">
           <span class="os"><svg><use href="#i-win"/></svg>Windows</span>
           <span class="det">Windows 10 et 11, 64 bits</span>
-          <span class="file"><span>AppJeux-Demo-0.9.10-Windows.exe</span><b>135 Mo<svg><use href="#i-dl"/></svg></b></span>
+          <span class="file"><span id="dl-win-name">AppJeux-Setup-0.9.37.exe</span><b><span id="dl-win-size">125 Mo</span><svg><use href="#i-dl"/></svg></b></span>
         </a>
-        <a class="reveal" href="https://github.com/FV-1/AppJeux-Demo/releases/latest/download/AppJeux-Demo-0.9.10-macOS-AppleSilicon.zip">
-          <span class="os"><svg><use href="#i-apple"/></svg>macOS Apple Silicon</span>
-          <span class="det">Mac avec puce M1, M2, M3 ou plus récente</span>
-          <span class="file"><span>AppJeux-Demo-0.9.10-macOS-AppleSilicon.zip</span><b>158 Mo<svg><use href="#i-dl"/></svg></b></span>
-        </a>
-        <a class="reveal" href="https://github.com/FV-1/AppJeux-Demo/releases/latest/download/AppJeux-Demo-0.9.10-macOS-Intel.zip">
-          <span class="os"><svg><use href="#i-apple"/></svg>macOS Intel</span>
-          <span class="det">Mac avec processeur Intel</span>
-          <span class="file"><span>AppJeux-Demo-0.9.10-macOS-Intel.zip</span><b>222 Mo<svg><use href="#i-dl"/></svg></b></span>
-        </a>
+        <div class="soon reveal">
+          <span class="os"><svg><use href="#i-apple"/></svg>macOS</span>
+          <span class="det">Mac Apple Silicon et Intel</span>
+          <span class="file"><span>Application · dmg</span><b>Bientôt disponible</b></span>
+        </div>
         <div class="soon reveal">
           <span class="os"><svg><use href="#l-linux"/></svg>Linux</span>
           <span class="det">AppImage pour Ubuntu, Debian, Fedora et les autres distributions</span>
           <span class="file"><span>AppImage · x64</span><b>Bientôt disponible</b></span>
         </div>
       </div>
-      <p class="dl-note">Exécutables non signés : sous Windows, cliquez sur <em>Informations complémentaires</em> puis <em>Exécuter quand même</em>. Sous macOS, faites clic droit puis <em>Ouvrir</em> au premier lancement.</p>
+      <p class="dl-note">Installateur non signé : si Windows affiche un avertissement SmartScreen, cliquez sur <em>Informations complémentaires</em> puis <em>Exécuter quand même</em>.</p>
     </div>
   </section>
 </main>
@@ -1115,6 +1024,19 @@ footer .wrap { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 10px 28
     })
   })
 })()
+</script>
+<script>
+// Lien direct vers l'installateur de la dernière release ; sans réseau, le lien vers la page des releases reste.
+fetch('https://api.github.com/repos/FV-1/AppJeux/releases/latest')
+  .then((r) => (r.ok ? r.json() : null))
+  .then((rel) => {
+    const exe = rel && (rel.assets || []).find((a) => /\.exe$/i.test(a.name))
+    if (!exe) return
+    document.getElementById('dl-win').href = exe.browser_download_url
+    document.getElementById('dl-win-name').textContent = exe.name
+    document.getElementById('dl-win-size').textContent = Math.round(exe.size / 1048576) + ' Mo'
+  })
+  .catch(() => {})
 </script>
 
 </body>
